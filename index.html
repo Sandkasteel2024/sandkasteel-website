@@ -177,6 +177,13 @@ footer{text-align:center;background:var(--sand);padding:28px 20px;color:var(--mu
 
 
 
+/* Electric blinds page matches the coffee-machine tutorial video placement */
+#blinds{max-width:760px;padding-top:22px;padding-bottom:34px}
+#blinds .page-lead{margin-bottom:18px}
+#blinds .coffee-video{position:sticky;top:18px}
+#blinds .instruction-card{margin:0 0 13px}
+@media(max-width:850px){#blinds .coffee-video{position:static;grid-row:1}#blinds .microwave-manual{grid-row:2}}
+
 /* Ground-floor photo gallery */
 .ground-floor-gallery{margin:22px 0 28px;padding:22px;background:rgba(255,255,255,.72);border:1px solid rgba(190,169,128,.28);border-radius:18px;box-shadow:0 10px 28px rgba(23,59,70,.07)}
 .ground-floor-gallery h3{margin:0 0 8px;color:#173b46;font-size:1.45rem}
@@ -827,7 +834,37 @@ img,iframe{max-width:100%}
   </section>
   <section class="page" id="blinds">
     <div class="page-actions instruction-top"><button class="back" data-home>← Back to Sandkasteel</button><div class="page-bookings" aria-label="Choose a booking platform"><a class="page-bookings-airbnb" href="https://www.airbnb.co.za/rooms/1510900708000777220?check_in=2027-03-01&amp;check_out=2027-03-03&amp;adults=1&amp;s=67&amp;unique_share_id=c2e55082-84bb-41e8-94da-7bf1215aca9b" target="_blank" rel="noopener noreferrer">Book Now – Airbnb</a><a class="page-bookings-lekke" href="https://www.lekkeslaap.co.za/accommodation/sandkasteel" target="_blank" rel="noopener noreferrer">Book Now – LekkeSlaap</a></div></div>
-<h2 class="page-title">Blinds</h2><p class="page-lead">How to operate the blinds around the house.</p><div class="instruction-card"><p class="note">Blind operating instructions to be added, including any important care notes.</p></div>
+<h2 class="page-title">Electric Blinds</h2>
+<p class="page-lead">Simple instructions for operating the electric blinds throughout Sandkasteel. All blinds work in the same way.</p>
+<div class="microwave-media-grid blinds-media-grid">
+  <div class="microwave-manual">
+    <div class="instruction-card">
+      <h3>Using the remote control</h3>
+      <p>Use the remote to select and operate each blind individually.</p>
+      <ol class="steps">
+        <li><strong>Select the blind.</strong> Press the left ◀ or right ▶ arrow to move between the blind numbers.</li>
+        <li><strong>Check the display.</strong> Make sure the correct blind number is shown on the remote before operating it.</li>
+        <li><strong>Open the blind.</strong> Press the ▲ up arrow once to open the selected blind.</li>
+        <li><strong>Close the blind.</strong> Press the ▼ down arrow once to close the selected blind.</li>
+      </ol>
+      <p class="note">Remember to select the correct blind number before pressing the up or down button.</p>
+    </div>
+    <div class="instruction-card">
+      <h3>Important reminders</h3>
+      <ul class="steps">
+        <li>Please do not allow children to play with the remote control.</li>
+        <li>Do not pull, push or force the blinds by hand.</li>
+        <li>If a blind does not respond, check that the correct blind number is selected and try again.</li>
+        <li>If you still experience a problem, please contact the host for assistance.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="microwave-video coffee-video">
+    <h3>Watch the Electric Blinds Demonstration</h3>
+    <div class="coffee-video-frame"><iframe src="https://www.youtube.com/embed/vGb1r-0mkss" title="Electric blinds demonstration at Sandkasteel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p class="note">The video demonstrates how to use the remote control and operate the blinds.</p>
+  </div>
+</div>
     <div class="instruction-bottom"><button class="back" data-home>← Back to Sandkasteel</button><a class="instruction-facebook" href="https://www.facebook.com/share/14iHGB6FTJh/" target="_blank" rel="noopener noreferrer">Follow Us on Facebook <span aria-hidden="true">↗</span></a></div>
   </section>
   <section class="page" id="wifi">
